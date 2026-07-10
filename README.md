@@ -151,10 +151,10 @@ You can add screenshots of:
 - B.Tech in Information Technology
 
 GitHub:
-https://github.com/your-github-username
+https://github.com/ashishbawne28
 
 LinkedIn:
-https://linkedin.com/in/your-linkedin-profile
+https://linkedin.com/in/ashishbawne/
 
 ---
 
