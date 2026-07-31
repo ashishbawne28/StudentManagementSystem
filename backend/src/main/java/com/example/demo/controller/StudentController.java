@@ -9,7 +9,7 @@ import com.example.demo.entity.Student;
 import com.example.demo.service.StudentService;
 
 @RestController
-@RequestMapping("/students")
+@RequestMapping("/student")
 @CrossOrigin(origins = "http://127.0.0.1:5500")
 public class StudentController {
 
